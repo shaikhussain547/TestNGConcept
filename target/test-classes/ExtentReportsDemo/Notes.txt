@@ -1,0 +1,38 @@
+Listener: TestNG listeners are the piece of code that listens to the events occurring in the TestNG.
+
+By using TestNG listeners 'ITestListener' or 'TestListenerAdapter' we can change the default 
+behaviour of TestNG and write our own implementation when a Test fails or Skips etc.
+
+We extend TestListenerAdapter which intern implements ITestListener interface with empty methods.
+So again we don't have to override other methods from the ITestListener interface which we may not needed.
+
+Extent Reports is an open-source HTML reporting library useful for test automation. 
+Extent API can produce more interactive reports, a dashboard view, graphical view, 
+capture screenshots at every test step and emailable reports.
+
+Extent Report Maven Dependency:
+
+https://mvnrepository.com/artifact/com.aventstack/extentreports
+
+<!-- Source: https://mvnrepository.com/artifact/com.aventstack/extentreports -->
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.2</version>
+    <scope>compile</scope>
+</dependency>
+
+# Integrate Listeners class with Test Class.
+
+1. Add a @Listeners(package.classname.class)
+	Ex: @Listeners(ExtentReportsDemo.ExtentListenerClass.class)
+	
+2. 
+
+
+
+
+
+
+
+

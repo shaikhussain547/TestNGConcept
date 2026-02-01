@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Sample Login Test">
+	
+	<listeners>
+		<listener class-name="ExtentReportsDemo.ExtentListenerClass" />
+	</listeners>
+
+  <test thread-count="5" name="Login Test Scenario">
+    <classes>
+      <class name="ExtentReportsDemo.SampleTest2"/>
+    </classes>
+  </test> <!-- Login Test Scenario -->
+</suite> <!-- Sample Login Test -->
