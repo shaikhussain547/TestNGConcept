@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="3" failed="1" skipped="1">
+<testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-02T00:17:53 IST" name="Sample Login Test" finished-at="2026-02-02T00:17:54 IST" duration-ms="529">
+  <suite started-at="2026-11-04T22:12:30 IST" name="RetryFailedSuite" finished-at="2026-11-04T22:12:30 IST" duration-ms="90">
     <groups>
     </groups>
-    <test started-at="2026-02-02T00:17:53 IST" name="Login Test Scenario" finished-at="2026-02-02T00:17:54 IST" duration-ms="529">
-      <class name="ExtentReportsDemo.SampleTest2">
-        <test-method signature="clickLoginBtn()[pri:0, instance:ExtentReportsDemo.SampleTest2@51e69659]" started-at="2026-02-02T00:17:54 IST" name="clickLoginBtn" finished-at="2026-02-02T00:17:54 IST" duration-ms="25" status="FAIL">
+    <test started-at="2026-11-04T22:12:30 IST" name="Test" finished-at="2026-11-04T22:12:30 IST" duration-ms="90">
+      <class name="RetryLogic.SampleTest">
+        <test-method signature="Test1()[pri:0, instance:RetryLogic.SampleTest@49049a04]" started-at="2026-11-04T22:12:30 IST" name="Test1" finished-at="2026-11-04T22:12:30 IST" duration-ms="23" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[expected [true] but found [false]]]>
@@ -16,9 +16,12 @@
               <![CDATA[java.lang.AssertionError: expected [true] but found [false]
 at org.testng.Assert.fail(Assert.java:111)
 at org.testng.Assert.failNotEquals(Assert.java:1578)
-at org.testng.Assert.assertTrue(Assert.java:57)
-at org.testng.Assert.assertTrue(Assert.java:67)
-at ExtentReportsDemo.SampleTest2.clickLoginBtn(SampleTest2.java:31)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1067)
+at org.testng.Assert.assertEquals(Assert.java:1031)
+at org.testng.Assert.assertEquals(Assert.java:1077)
+at RetryLogic.SampleTest.Test1(SampleTest.java:11)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -52,27 +55,22 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- clickLoginBtn -->
-        <test-method signature="enterPassword()[pri:0, instance:ExtentReportsDemo.SampleTest2@51e69659]" started-at="2026-02-02T00:17:54 IST" name="enterPassword" finished-at="2026-02-02T00:17:54 IST" duration-ms="2" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- enterPassword -->
-        <test-method signature="enterUsername()[pri:0, instance:ExtentReportsDemo.SampleTest2@51e69659]" started-at="2026-02-02T00:17:54 IST" name="enterUsername" finished-at="2026-02-02T00:17:54 IST" duration-ms="3" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- enterUsername -->
-        <test-method signature="launchBrowser()[pri:0, instance:ExtentReportsDemo.SampleTest2@51e69659]" started-at="2026-02-02T00:17:54 IST" name="launchBrowser" finished-at="2026-02-02T00:17:54 IST" duration-ms="2" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- launchBrowser -->
-        <test-method signature="verifyLogout()[pri:0, instance:ExtentReportsDemo.SampleTest2@51e69659]" started-at="2026-02-02T00:17:54 IST" name="verifyLogout" finished-at="2026-02-02T00:17:54 IST" duration-ms="2" status="SKIP">
-          <exception class="org.testng.SkipException">
+        </test-method> <!-- Test1 -->
+        <test-method signature="Test2()[pri:0, instance:RetryLogic.SampleTest@49049a04]" started-at="2026-11-04T22:12:30 IST" name="Test2" finished-at="2026-11-04T22:12:30 IST" duration-ms="3" status="FAIL">
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[Skipping this test case with exception...]]>
+              <![CDATA[expected [true] but found [false]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.testng.SkipException: Skipping this test case with exception...
-at ExtentReportsDemo.SampleTest2.verifyLogout(SampleTest2.java:37)
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:1067)
+at org.testng.Assert.assertEquals(Assert.java:1031)
+at org.testng.Assert.assertEquals(Assert.java:1077)
+at RetryLogic.SampleTest.Test2(SampleTest.java:17)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -103,11 +101,11 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyLogout -->
-      </class> <!-- ExtentReportsDemo.SampleTest2 -->
-    </test> <!-- Login Test Scenario -->
-  </suite> <!-- Sample Login Test -->
+        </test-method> <!-- Test2 -->
+      </class> <!-- RetryLogic.SampleTest -->
+    </test> <!-- Test -->
+  </suite> <!-- RetryFailedSuite -->
 </testng-results>

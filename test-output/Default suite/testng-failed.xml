@@ -3,15 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="ExtentReportsDemo.BasicExtentReportClass">
+      <class name="TestNGFeatures.ExceptionTimeOutTest">
         <methods>
-          <include name="getTestResult"/>
-          <include name="onFinish"/>
-          <include name="verifyEmail"/>
-          <include name="verifyTitle"/>
-          <include name="startReport"/>
+          <include name="timeoutTest"/>
         </methods>
-      </class> <!-- ExtentReportsDemo.BasicExtentReportClass -->
+      </class> <!-- TestNGFeatures.ExceptionTimeOutTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

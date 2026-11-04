@@ -22,7 +22,7 @@ public class PriorityConcept {
 		System.out.println("enter username");
 	}
 	
-	@Test(priority = 4, enabled = true)
+	@Test(priority = 4, enabled = false)
 	public void enterPassword() 
 	{
 		System.out.println("enter password");
